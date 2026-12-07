@@ -7,12 +7,27 @@ body {
 }
 
 header {
-    background: #0d9488;
+    background: linear-gradient(135deg, #0d9488, #0f766e);
     color: white;
-    padding: 25px;
-    border-radius: 8px;
+    padding: 35px 20px;
+    border-radius: 12px;
     text-align: center;
-    margin-bottom: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 15px rgba(13, 148, 136, 0.25);
+}
+
+.menu-botones {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.menu-botones a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 .noticia-blog {
@@ -42,9 +57,22 @@ a {
 }
 
 footer {
+     background-color: #1e293b;
+    color: #e2e8f0;
+    padding: 30px;
+    border-radius: 12px;
     margin-top: 40px;
-    padding-top: 20px;
-    border-top: 1px solid #ccc;
+}
+
+.footer-caja {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+footer a {
+    color: #5eead4;
 }
 
 .noticia-blog img {
@@ -58,10 +86,7 @@ footer {
     flex: 1 1 280px;
     background: white;
     padding: 15px;
-    border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
-
 
 .contenedor-servicios {
     display: flex;
